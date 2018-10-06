@@ -1,3 +1,5 @@
+
+<pre>
 @echo off
 REM ---------------------------------------------------------------------------
 REM Assumed that the folder where vDOS available is in c:\mf\utils\vDOS
@@ -15,3 +17,4 @@ echo mouse=ON >> config.txt
 echo path c:\mf\utils >> autoexec.txt
 
 start c:\mf\utils\vdos\vdos.exe
+</pre>

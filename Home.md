@@ -2,5 +2,5 @@ This is just for me to keep my varuious bits and pieces of source code I may nee
 
 It could be in any of the languages..  (command line, python, javascript etc..)
 
-1. #vDOS.BAT Run vDos with settings required to make my hard disks available, enable mouse etc.
+1. [[vDOS.BAT]] Run vDos with settings required to make my hard disks available, enable mouse etc.
 

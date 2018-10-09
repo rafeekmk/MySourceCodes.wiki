@@ -6,3 +6,6 @@ It could be in any of the languages..  (command line, python, javascript etc..)
 
 2. [[FOX.PY]] Sample code to manipulate fox/dbase files in python
 
+3. [[save2dbf]] A way to save result of an sql query to a dbf file
+
+

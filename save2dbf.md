@@ -1,3 +1,4 @@
+<pre>
 #
 # save_as_dbf() function executes and saves the resultset of a query to a dbf file
 #
@@ -47,3 +48,4 @@ def save_as_dbf(sql, f_name):
 
 save_as_dbf('select * from sample.dbf', 'f://t2.dbf')
 
+</pre>

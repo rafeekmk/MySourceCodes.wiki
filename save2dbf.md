@@ -36,7 +36,12 @@ def save2dbf(rs_cur, dbf_cur, sql, f_name):
 	for col in cols:
 	#	print(col)
 
-		col_type = str(col[1]).strip('<class ')
+`		col_type = str(col[1]).strip('<class ')`
+
+		if col_type == "'bool'>":
+			col_type = 'L'
+
+`		col_type = str(col[1]).strip('<class ')`
 
 		if col_type == "'bool'>":
 			col_type = 'L'
@@ -66,5 +71,5 @@ fc = pypyodbc.connect('DSN=fleet')
 cur = fc.cursor()
 save2dbf(cur, cur, 'select * from sample.dbf', 'f://res_set.dbf')
 
-</pre>
+</code>
 
